@@ -1,5 +1,3 @@
-Hey Guys!
-
 **Environment**
  - The app was made in NodeJS**
  - Framework: ExpressJS**
